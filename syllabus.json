@@ -1,0 +1,212 @@
+{
+ "title": "Python & Statistics Tutor",
+ "subtitle": "Python and statistics basics for data analytics",
+ "topics": [
+  {
+   "id": "basics",
+   "name": "Variables and data types",
+   "notes": "int, float, str, bool; type(); conversion with int(), float(), str(); f-strings. / gives float, // floor division, % remainder, ** power.",
+   "group": "Python",
+   "lessons": [
+    "Variables and naming rules",
+    "Numbers: int and float",
+    "Strings and f-strings",
+    "Booleans and comparisons",
+    "Type checking and conversion",
+    "Arithmetic operators"
+   ]
+  },
+  {
+   "id": "collections",
+   "name": "Lists, tuples, sets and dictionaries",
+   "notes": "Lists are mutable and ordered; tuples immutable; sets hold unique items; dicts map keys to values. Indexing starts at 0; slicing excludes the stop index.",
+   "group": "Python",
+   "lessons": [
+    "Lists: indexing and slicing",
+    "List methods",
+    "Tuples",
+    "Sets",
+    "Dictionaries",
+    "Choosing the right collection"
+   ]
+  },
+  {
+   "id": "flow",
+   "name": "Conditions and loops",
+   "notes": "if / elif / else, for, while, range(stop excluded), break, continue. Indentation defines blocks.",
+   "group": "Python",
+   "lessons": [
+    "if, elif and else",
+    "for loops and range",
+    "while loops",
+    "break and continue",
+    "Looping over collections"
+   ]
+  },
+  {
+   "id": "functions",
+   "name": "Functions and comprehensions",
+   "notes": "def, return, default arguments, lambda, list and dict comprehensions. Avoid mutable default arguments.",
+   "group": "Python",
+   "lessons": [
+    "Defining and calling functions",
+    "Arguments and return values",
+    "Default and keyword arguments",
+    "Lambda functions",
+    "List and dictionary comprehensions"
+   ]
+  },
+  {
+   "id": "files",
+   "name": "Files and error handling",
+   "notes": "with open(...) closes files automatically; csv module; try / except with specific exception types.",
+   "group": "Python",
+   "lessons": [
+    "Reading and writing text files",
+    "Working with CSV files",
+    "try and except",
+    "Raising and handling specific errors"
+   ]
+  },
+  {
+   "id": "numpy",
+   "name": "NumPy basics",
+   "notes": "Arrays, shape, dtype, vectorised operations, boolean masks, broadcasting; mean, sum with axis (axis=0 goes down columns).",
+   "group": "Python",
+   "lessons": [
+    "Creating arrays",
+    "Shape and data types",
+    "Indexing and boolean masks",
+    "Vectorised operations and broadcasting",
+    "Aggregations and axis"
+   ]
+  },
+  {
+   "id": "pandas",
+   "name": "pandas: load and select",
+   "notes": "pd.read_csv, head, info, describe, df[col], loc (label based, includes end) and iloc (position based, excludes end), boolean filtering with & and | in parentheses.",
+   "group": "Python",
+   "lessons": [
+    "Series and DataFrame",
+    "Reading a CSV",
+    "Inspecting data",
+    "Selecting with loc and iloc",
+    "Filtering rows"
+   ]
+  },
+  {
+   "id": "cleaning",
+   "name": "Data cleaning",
+   "notes": "isna, fillna, dropna, drop_duplicates, astype, str methods, pd.to_datetime. Most methods return a new object, so assign the result.",
+   "group": "Python",
+   "lessons": [
+    "Finding missing values",
+    "Filling or dropping missing values",
+    "Duplicates",
+    "Fixing data types",
+    "Cleaning text and dates"
+   ]
+  },
+  {
+   "id": "groupby",
+   "name": "Grouping and merging",
+   "notes": "groupby with agg, sort_values, value_counts, pivot_table, merge (inner default, left, right, outer), concat.",
+   "group": "Python",
+   "lessons": [
+    "value_counts and sorting",
+    "groupby and agg",
+    "Pivot tables",
+    "Merging DataFrames",
+    "Concatenating"
+   ]
+  },
+  {
+   "id": "viz",
+   "name": "Charts with matplotlib",
+   "notes": "Line for trends, bar for categories, histogram for distributions, scatter for relationships. plt.title, xlabel, ylabel, show.",
+   "group": "Python",
+   "lessons": [
+    "Anatomy of a chart",
+    "Line and bar charts",
+    "Histograms",
+    "Scatter plots",
+    "Choosing the right chart"
+   ]
+  },
+  {
+   "id": "descriptive",
+   "name": "Descriptive statistics",
+   "notes": "Summarises the data in hand. Mean, median, mode; range, variance, standard deviation, IQR = Q3 - Q1. Sample variance divides by n - 1; pandas std uses n - 1, numpy std uses n by default.",
+   "group": "Statistics",
+   "lessons": [
+    "Types of data",
+    "Mean, median and mode",
+    "Range, variance and standard deviation",
+    "Quartiles, percentiles and IQR",
+    "Skewness and kurtosis"
+   ]
+  },
+  {
+   "id": "univariate",
+   "name": "Univariate analysis",
+   "notes": "Analysis of one variable at a time. Numeric: summary statistics, histogram, box plot. Categorical: counts, proportions, bar chart. A common outlier rule is beyond 1.5 x IQR from the quartiles; it flags points, it does not prove they are errors.",
+   "group": "Statistics",
+   "lessons": [
+    "Frequency tables",
+    "Histograms and distribution shape",
+    "Box plots and outliers",
+    "Analysing categorical variables"
+   ]
+  },
+  {
+   "id": "bivariate",
+   "name": "Bivariate and multivariate analysis",
+   "notes": "Relationships between variables. Scatter plot and correlation for two numeric; group summaries and box plots for numeric by category; crosstab for two categorical. Pearson measures linear association, Spearman monotonic. Correlation does not imply causation.",
+   "group": "Statistics",
+   "lessons": [
+    "Scatter plots and covariance",
+    "Pearson and Spearman correlation",
+    "Comparing groups and crosstabs",
+    "Correlation versus causation",
+    "Looking at many variables"
+   ]
+  },
+  {
+   "id": "probability",
+   "name": "Probability and distributions",
+   "notes": "Probability lies from 0 to 1. Bernoulli, binomial, Poisson, uniform, normal. In a normal distribution about 68, 95 and 99.7 percent lie within 1, 2 and 3 standard deviations. z = (x - mean) / sd.",
+   "group": "Statistics",
+   "lessons": [
+    "Probability basics",
+    "Conditional probability and Bayes theorem",
+    "Binomial and Poisson distributions",
+    "Normal distribution and z-scores"
+   ]
+  },
+  {
+   "id": "inferential",
+   "name": "Inferential statistics",
+   "notes": "Draws conclusions about a population from a sample. Standard error of the mean = s / sqrt(n). A 95 percent confidence procedure captures the true value in about 95 percent of repeated samples; it is not a 95 percent probability for one computed interval. Central limit theorem: means of large independent samples with finite variance are approximately normal.",
+   "group": "Statistics",
+   "lessons": [
+    "Population, sample and sampling methods",
+    "Sampling distributions and central limit theorem",
+    "Standard error",
+    "Confidence intervals"
+   ]
+  },
+  {
+   "id": "hypothesis",
+   "name": "Hypothesis testing",
+   "notes": "State H0 and H1, choose alpha, compute a statistic and p-value. p-value = probability of a result at least this extreme if H0 is true, not the probability H0 is true. Type I error rejects a true H0; type II fails to reject a false one. t-tests for means, chi-square for categorical association, ANOVA for three or more means.",
+   "group": "Statistics",
+   "lessons": [
+    "Null and alternative hypotheses",
+    "p-values and significance",
+    "Type I and II errors and power",
+    "t-tests",
+    "Chi-square test and ANOVA"
+   ]
+  }
+ ]
+}
